@@ -1,6 +1,5 @@
 # My First Website
-## Description
-THis is my first website created using HTML and CSS. A simple paragraph about Harry Potter.
+A simple website about Harry Potter.
 ## Pages
 - index.html (Home)
 - about.html (About)

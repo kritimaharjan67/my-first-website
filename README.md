@@ -1,5 +1,5 @@
 # My First Website
-A simple website about Harry Potter.
+A simple website about Harry Potter. This website is published using GitHub Pages.
 ## Pages
 - index.html (Home)
 - about.html (About)
